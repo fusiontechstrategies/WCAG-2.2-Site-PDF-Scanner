@@ -4,7 +4,7 @@
 # Browser engine: python -m playwright install chromium
 aiohttp==3.14.5
 beautifulsoup4==4.15.0
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 click==8.5.1
 cssutils==2.15.0
 defusedxml==0.7.1
