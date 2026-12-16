@@ -265,7 +265,7 @@ class TextAnalysisDependencyTests(unittest.TestCase):
         requirements = (Path(__file__).resolve().parents[1] / "requirements.txt").read_text(encoding="utf-8")
         self.assertNotIn("nltk", requirements.lower())
         self.assertNotIn("textstat", requirements.lower())
-        self.assertIn("pyphen==0.18.1", requirements)
+        self.assertIn("pyphen==0.19.0", requirements)
 
         paragraph = "Clear content helps readers understand important public services and complete essential tasks. " * 6
         soup = scanner.BeautifulSoup(f"<html><body><main>{paragraph}</main></body></html>", "lxml")
