@@ -11,8 +11,8 @@ defusedxml==0.7.1
 fpdf2==2.9.0
 lxml==6.2.1
 Pillow==13.0.0
-pikepdf==10.18.4
-playwright==1.66.0
+pikepdf==10.18.5
+playwright==1.66.1
 pyphen==0.19.0
 pyspellchecker==0.9.1
 questionary==2.1.1
